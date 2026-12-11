@@ -23,7 +23,7 @@ This project implements a biometric liveness detection system to distinguish rea
 https://www.kaggle.com/datasets/tapakah68/anti-spoofing
 
 ## Project Files
-- AntiSpoofing.ipynb — Implementation and experiments
+- Liveness_AntiSpoofing_Colab.ipynb — Implementation and experiments
 - Report.docx — Project report
 - Presentation.pdf — Project presentation
 - Test_Video_1.mp4
